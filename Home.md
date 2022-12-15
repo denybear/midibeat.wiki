@@ -4,7 +4,7 @@ The goal of midibeat is very simple: it allows Raspberry Pico to send MIDI clock
 This project heavily relies on [rpicomidi](https://github.com/rppicomidi) work, and in particular on its [tinyUSB midi host implementation](https://github.com/rppicomidi/tinyusb) and on [midi2usbhost](https://github.com/rppicomidi/midi2usbhost) as an implementation example.  
 ## The problem
 
-When playing with a groovebox in a band, and in particular with a drummer, it is very difficult to adapt groovebox rhythm to the one of the band. Indeed, groovebax provides a very straight rhythm, while a drummer is not that precise. After a couple of minutes, groovebox and band end up in total desynchronisation.
+When playing with a groovebox in a band, and in particular with a drummer, it is very difficult to adapt groovebox rhythm to the one of the band. Indeed, groovebox provides a very straight rhythm, while a drummer is not that precise. After a couple of minutes, groovebox and band end up in total desynchronisation.
 
 
 ## The solution
