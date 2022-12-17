@@ -14,15 +14,17 @@ Electronic diagram is very easy.
 * Switch is connected to GP16
 * Optional LED is connected to GP17
 * Onboard LED is connected to GP25
-* Power is 5V, 500mA-1A
+* Power is 5V, 500mA-1A (connected to VBUS - GND)  
+
 ![](https://github.com/denybear/midibeat/blob/main/pictures/Picture2.png)
 
 ## Finished product
 To make it easier to use:
 * I put PICO in a case, outputting a USB type A cable to connect to power pack (phone charger). I soldered USB cable power threads to pico's VBUS and GND.
 * PICO micro-USB plug is connected to groovebox MIDI USB input plug.
-* I separated switch from the pico, so the singer can have it easily in hand and press the button when required; I integrated my switch and optional LED+resistor to a plastic tube; it is connected to pico through a regular stereo jack cable that I use to transport signals (ground, GP16, GP17).    
+* I separated switch from the pico, so the singer can have it easily in hand and press the button when required; I integrated my switch and optional LED + resistor to a plastic tube; it is connected to pico through a regular stereo jack cable that I use to transport signals (ground, GP16, GP17).    
 
 My finished project actually looks like this:  
+
 ![](https://github.com/denybear/midibeat/blob/main/pictures/Picture3.png)
  
