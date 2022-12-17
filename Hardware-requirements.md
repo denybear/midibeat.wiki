@@ -24,4 +24,5 @@ To make it easier to use:
 * I separated switch from the pico, so the singer can have it easily in hand and press the button when required; I integrated my switch and optional LED+resistor to a plastic tube; it is connected to pico through a regular stereo jack cable that I use to transport signals (ground, GP16, GP17).    
 
 My finished project actually looks like this:  
+![](https://github.com/denybear/midibeat/blob/main/pictures/Picture3.png)
  
