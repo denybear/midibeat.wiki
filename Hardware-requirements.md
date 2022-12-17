@@ -8,12 +8,14 @@ For this project, you need:
 # Electronics
 Electronic diagram is very easy.  
 ## Block diagram
+![](https://github.com/denybear/midibeat/blob/main/pictures/Picture1.png)
 
 ## Breadboard
 * Switch is connected to GP16
 * Optional LED is connected to GP17
 * Onboard LED is connected to GP25
 * Power is 5V, 500mA-1A
+![](https://github.com/denybear/midibeat/blob/main/pictures/Picture2.png)
 
 ## Finished product
 To make it easier to use:
