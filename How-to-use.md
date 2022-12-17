@@ -7,6 +7,9 @@ When you press play on your groovebox, it will play at a default BPM of 120.
 Pressing the switch at every beat will adjust the BPM to the same rhythm.
 That's it !!!
 
+# Demo
+Video available here : 
+
 # Options
 4 options are provided for time adjustment. Options are activated by pressing the switch on for X seconds at power up.
 Basically, hold the switch on and power on your pico device.  
