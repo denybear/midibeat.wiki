@@ -8,7 +8,7 @@ Pressing the switch at every beat will adjust the BPM to the same rhythm.
 That's it !!!
 
 # Demo
-Video available here : 
+Video available [on Youtube](https://youtu.be/8qJb-qsBC0I) 
 
 # Options
 4 options are provided for time adjustment. Options are activated by pressing the switch on for X seconds at power up.
