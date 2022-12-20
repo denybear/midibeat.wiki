@@ -16,7 +16,9 @@ Electronic diagram is very easy.
 * Onboard LED is connected to GP25
 * Power is 5V, 500mA-1A (connected to VBUS - GND)  
 
-Note that electronics is based on pull-up of switch GPIO pin, ie. when the switch is not active (that is open), GPIO is considered as UP. When switch is active, GPIO pin is brought DOWN by connecting to the ground. This design avoid sending voltage to pico GPIO pins, saving extra resistors (which would be required to limit current in case we would input voltage to pico pins).  
+Note that electronics is based on "pull-up" of switch GPIO pin, ie. when the switch is not active (that is open), GPIO is considered as UP. When switch is active, GPIO pin is brought DOWN by connecting to the ground via the closed switch. 
+
+This design avoids sending voltage to pico GPIO pins, saving extra resistors (which would be required to limit current in case we would input voltage to pico pins).  
 
 
 ![](https://github.com/denybear/midibeat/blob/main/pictures/Picture2.png)
