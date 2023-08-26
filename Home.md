@@ -1,3 +1,5 @@
+# NOTE: This project is deprecated - please check [PICOVATION](https://github.com/denybear/picovation) instead !
+
 # midibeat
 
 The goal of midibeat is very simple: it allows Raspberry Pico to send MIDI clock ticks to a groovebox at each press of a button.  
